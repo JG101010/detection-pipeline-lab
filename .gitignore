@@ -1,0 +1,30 @@
+#macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+lambda/.venv/
+lambda/.pytest_cache/
+
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*.override.tf
+*.override.tf.json
+.terraform.lock.hcl
+
+# VSCode
+.vscode/
+
+#Env/secrets
+.env
+.env.*
+.envrc
+.envrc.*
+.envrc.d/*
